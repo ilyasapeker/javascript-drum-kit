@@ -1,39 +1,37 @@
 # 🥁 Javascript Drum Kit
 
-Bu proje, HTML, CSS ve JavaScript kullanılarak oluşturulmuş **profesyonel bir interaktif Drum Kit uygulamasıdır**.  
-Kullanıcı hem fareyle hem de klavyeden tuşlara basarak gerçek davul sesleri çıkarabilir.
+Bu proje, **JavaScript**, **HTML** ve **CSS** kullanılarak oluşturulmuş etkileşimli bir Drum Kit uygulamasıdır.  
+Klavye tuşlarına basarak davul seslerini çalabilir, kendi ritminizi oluşturabilirsiniz!  
 
 ---
 
-## 🚀 Özellikler
-- 🎧 Klavye + Fare etkileşimi
-- ✨ Neon glow efektleri
-- 💡 3D gölgeli buton animasyonları
-- 🎶 Gerçek drum sample’ları (kick, snare, tom, ride, hihat vb.)
-- 🎨 Arka plan silüetli modern tasarım
+## 🚀 Canlı Site
+🔗 [Javascript Drum Kit](https://ilyasapeker.github.io/javascript-drum-kit/)
+
+![Proje Ekran Görüntüsü](screenshot.png)
 
 ---
 
-## 🎹 Tuşlar ve Sesler
-| Tuş | Ses |
-|-----|------|
-| A | Kick |
-| S | Snare |
-| D | Tom |
-| F | Clap |
-| G | Hi-Hat |
-| H | Boom |
-| J | Ride |
-| K | Open Hat |
-| L | Tink |
+## 🧱 Kullanılan Teknolojiler
+- HTML5  
+- CSS3 (Neon & Glow efektleri)  
+- Vanilla JavaScript (Event Listener, Audio API)  
 
 ---
 
-## ⚙️ Kurulum
+## 🕹️ Özellikler
+✅ Klavyeden tuşlara basarak ses çalma  
+✅ Neon parıltılı davul tasarımı  
+✅ Responsive (her ekrana uyumlu)  
+✅ Klavye animasyonu ve ışık efektleri  
+
+---
+
+## 📂 Kurulum
+Projeyi kendi bilgisayarına klonlamak için:
+
 ```bash
 git clone https://github.com/ilyasapeker/javascript-drum-kit.git
-cd Javascript-Drum-Kit
-
 
 👨‍💻 Geliştirici
 
