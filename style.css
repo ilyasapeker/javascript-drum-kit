@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* 🎵 Arka plan drum silüeti */
+body::before {
+  content: "";
+  background: url("images/drum.png") center/contain no-repeat;
+  position: absolute;
+  inset: 0;
+  opacity: 0.15; /* Görünürlük oranı (0.1–0.3 arası oynayabilirsin) */
+  filter: brightness(1.3) contrast(1.1) drop-shadow(0 0 35px #00e6e6);
+  z-index: -2;
+}
+
+/* 🌌 Ortayı öne çıkaran spotlight (vignette efekti) */
+body::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, rgba(0, 255, 255, 0.05) 0%, rgba(0, 0, 0, 0.9) 100%);
+  z-index: -1;
+}
+
+/* ✨ Başlık efekti */
+.title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+  text-shadow: 0 0 20px #00e6e6, 0 0 40px #00ffcc;
+  animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #00e6e6;
+  }
+  to {
+    text-shadow: 0 0 40px #00ffcc, 0 0 60px #00e6e6;
+  }
+}
+
+/* 🥁 Drum tuşları */
+.drum-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 600px;
+  z-index: 2;
+}
+
+.drum {
+  width: 90px;
+  height: 90px;
+  font-size: 1.6rem;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #0a0a0a, #141414);
+  color: #00ffff;
+  box-shadow: 0 5px 0 #009999, 0 0 25px rgba(0, 255, 255, 0.25);
+  cursor: pointer;
+  transition: all 0.15s ease-in-out;
+}
+
+.drum:active,
+.drum.playing {
+  transform: scale(0.9);
+  box-shadow: 0 0 30px #00ffcc, 0 0 60px #00e6e6;
+  background: #00cccc;
+  color: #fff;
+}
+
+/* 👣 Footer */
+footer {
+  position: absolute;
+  bottom: 15px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+  color: #ccc;
+}
